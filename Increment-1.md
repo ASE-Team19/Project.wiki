@@ -17,18 +17,25 @@ There are many apps which helps travelers but travel buddy aims to provide solut
 # 3.	Project Plan
 ## 3.1	Schedule for the four different increments
 
-
-
+![Increment](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/increments.PNG)
 
 ##  3.2	Project Timelines, Members, Task Responsibility
 The below are the issues that are created under first increment.  
 •	The tasks are assigned to different team members.  
 •	Once, the task is completed, it is closed.  
 
+![Members](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Members.JPG)
+
+![Task responsibilities](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Task%20Responsibilities.JPG)
+
 
 ## 3.3	Burndown Chart
 
+![Burn chart](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Report.JPG)
+
 ### Board 
+
+![Board](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Board.JPG)
 
 # 4.	First Increment Report
 ### 4.1	Existing Services/REST API
@@ -37,21 +44,41 @@ Google Maps API, Weather API, Translate API, Calculator Converter API.
 
 **Wireframes and Mockups**
 
+![Wireframe_Login](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/wireframe_login.jpg)
+
+![Wireframe_registration](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/wireframe_register.jpg)
+
 **Landing page**
+
+![Landing page](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/landing%20page.PNG)
 
 **Login page**
 
+https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/loginpage.PNG
+
 **Registration page**
+
+https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/registerpage.PNG
 
 **Homepage**
 
+![Home](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/homepage.PNG)
+
 **Architecture diagram**
+
+https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/architecture%20diagram.png
 
 **Sequence Diagram**
 
+https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Sequence%20diagram.jpg
+
 **UML Class Diagram**
 
+https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/class%20diagram.png
+
 **Use Case**
+
+https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Use%20Case.JPG
 
 # 5.	Project Management
 
