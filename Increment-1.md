@@ -54,11 +54,11 @@ Google Maps API, Weather API, Translate API, Calculator Converter API.
 
 **Login page**
 
-https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/loginpage.PNG
+![Login](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/loginpage.PNG)
 
 **Registration page**
 
-https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/registerpage.PNG
+![Registration](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/registerpage.PNG)
 
 **Homepage**
 
@@ -66,19 +66,18 @@ https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Image
 
 **Architecture diagram**
 
-https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/architecture%20diagram.png
-
+![Architecture](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/architecture%20diagram.png)
 **Sequence Diagram**
 
-https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Sequence%20diagram.jpg
+![Sequence](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Sequence%20diagram.jpg)
 
 **UML Class Diagram**
 
-https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/class%20diagram.png
+![Class](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/class%20diagram.png)
 
 **Use Case**
 
-https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Use%20Case.JPG
+![Use case](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment1/Images/Use%20Case.JPG)
 
 # 5.	Project Management
 
