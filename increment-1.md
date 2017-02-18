@@ -17,15 +17,14 @@ There are many apps which helps travelers but travel buddy aims to provide solut
 # 3.	Project Plan
 ## 3.1	Schedule for the four different increments
 
-Fig 1: Shows the 4 milestones created for the project.
+
 
 
 ##  3.2	Project Timelines, Members, Task Responsibility
 •	The below are the issues that are created under first increment.
 •	The tasks are assigned to different team members.
 •	Once, the task is completed, it is closed.
-fig 2  Shows the closed task under milestone 1.
-Fig 4: Members in the project
+
 
 ## 3.3	Burndown Chart
 
@@ -58,13 +57,14 @@ Google Maps API, Weather API, Translate API, Calculator Converter API.
 
 ## 6.1	 Implementation status report 
 **Technology Used**:  
-
-•	HTML, CSS, Bootstrap, JS and Angular JS. 
-**Work Completed**  :
-•	Design and Architecture of the Application 
-•	Login, Registration and home page 
-**Contribution**: 
-•	Sampath Gattu – 25% 
-•	Prathyusha Pottabathula – 25% 
-•	Sadanand Kallakuri – 25% 
-•	Nalla Abhiram Reddy – 25%
+•	HTML, CSS, Bootstrap, JS and Angular JS.  
+ 
+**Work Completed**  :  
+•	Design and Architecture of the Application   
+•	Login, Registration and home page  
+ 
+**Contribution**:   
+•	Sampath Gattu – 25%   
+•	Prathyusha Pottabathula – 25%   
+•	Sadanand Kallakuri – 25%   
+•	Nalla Abhiram Reddy – 25%  
