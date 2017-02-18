@@ -1,1 +1,1 @@
-                                            <B>PROJECT INCREMENT 1</B>
+                                            <bold>PROJECT INCREMENT 1</bold>
