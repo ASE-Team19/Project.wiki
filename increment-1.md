@@ -8,9 +8,9 @@ Our goal is to develop an application to help travel enthusiasts with all the ba
 ### Objectives: 
 Provide one stop solution to all the problems and requirement of travelers And Reduce burden on travelers of opening multiple apps to get information. To help travelers in hotel search,   
 ### Special features:
-•	Find travel buddy helps you find other travel enthusiasts.
-•	Integrated twitter timeline which helps you find what happening around you.
-•	Weather alerts. 
+•	Find travel buddy helps you find other travel enthusiasts.  
+•	Integrated twitter timeline which helps you find what happening around you.  
+•	Weather alerts.   
 ### Significance:
 There are many apps which helps travelers but travel buddy aims to provide solution to all the issues and requirements.  we target to provide a great platform with some unique features such a finding travel buddy, emergency services etc. 
 
