@@ -68,3 +68,9 @@ Google Maps API, Weather API, Translate API, Calculator Converter API.
 •	Prathyusha Pottabathula – 25%   
 •	Sadanand Kallakuri – 25%   
 •	Nalla Abhiram Reddy – 25%  
+
+**Bibliography**
+
+•	https://creately.com  
+•	https://w3layouts.com/  
+•	https://startbootstrap.com/
