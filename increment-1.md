@@ -21,9 +21,9 @@ There are many apps which helps travelers but travel buddy aims to provide solut
 
 
 ##  3.2	Project Timelines, Members, Task Responsibility
-•	The below are the issues that are created under first increment.
-•	The tasks are assigned to different team members.
-•	Once, the task is completed, it is closed.
+The below are the issues that are created under first increment.  
+•	The tasks are assigned to different team members.  
+•	Once, the task is completed, it is closed.  
 
 
 ## 3.3	Burndown Chart
