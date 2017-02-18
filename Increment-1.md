@@ -53,9 +53,9 @@ Google Maps API, Weather API, Translate API, Calculator Converter API.
 
 **Use Case**
 
-# 6.	Project Management
+# 5.	Project Management
 
-## 6.1	 Implementation status report 
+## 5.1	 Implementation status report 
 **Technology Used**:  
 •	HTML, CSS, Bootstrap, JS and Angular JS.  
  
@@ -69,7 +69,7 @@ Google Maps API, Weather API, Translate API, Calculator Converter API.
 •	Sadanand Kallakuri – 25%   
 •	Nalla Abhiram Reddy – 25%  
 
-**Bibliography**
+# 6. Bibliography
 
 •	https://creately.com  
 •	https://w3layouts.com/  
