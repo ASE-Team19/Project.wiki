@@ -57,7 +57,8 @@ Google Maps API, Weather API, Translate API, Calculator Converter API.
 # 6.	Project Management
 
 ## 6.1	 Implementation status report 
-**Technology Used**: 
+**Technology Used**:  
+
 •	HTML, CSS, Bootstrap, JS and Angular JS. 
 **Work Completed**  :
 •	Design and Architecture of the Application 
