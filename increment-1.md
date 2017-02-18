@@ -20,7 +20,7 @@ There are many apps which helps travelers but travel buddy aims to provide solut
 Fig 1: Shows the 4 milestones created for the project.
 
 
-# 3.2	Project Timelines, Members, Task Responsibility
+##  3.2	Project Timelines, Members, Task Responsibility
 •	The below are the issues that are created under first increment.
 •	The tasks are assigned to different team members.
 •	Once, the task is completed, it is closed.
