@@ -34,5 +34,19 @@ Wireframe:
 
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/Prathyushascreenshots/Translator.JPG)
 
+Hotel search page 
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/abhiramscreenshots/1.PNG)
+
+
+Once the location is entered , maps displays all hotels near by
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/abhiramscreenshots/2.PNG)
+
+You can get details of hotel by clicking on marker or from list on the right side  
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/abhiramscreenshots/3.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/abhiramscreenshots/4.PNG)
+
+## Translator 
+
 
 
