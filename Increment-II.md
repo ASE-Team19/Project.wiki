@@ -88,6 +88,45 @@ We have used Yandex API to language translation. The API gives access to the Yan
 ### Weather API 
 For this project we have used weatherunderground api for retrieving the weather conditions for a place given by the user. Our weather page provides information about the climate conditions, temperature, wind speed, humidity, visibility, also a link is provided for some additional information. The below image shows the weather page accessed by pressing on the weather image in the home page of the application.
 
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/weather1.JPG)
+
+The below image shows the climate conditions in Austin.
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/weather2.JPG)
+
+The below image shows the climate conditions of San Francisco.
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/weather3.JPG)
+
+### MongoDB
+
+In this project, MongoDB is used for storing the user’s data. 
+In the below image, the data is being entered in the register page.
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/regsad.JPG)
+
+On successful entry, these details are stored in the mongo database, as shown in the below image.
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/sadanandmongo.JPG)
+
+In the below image, the saved data is being entered in the login page.
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/sadanandlogin.JPG)
+
+On successful login, we are redirected to the home page.
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/successfullogin.JPG)
+
+Below images show other working examples.
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/sprinterzreg.JPG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/sprinterzmongo.JPG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/SadanandScreenshots/sprinterzlogin.JPG)
+
+
+
 
 
 
