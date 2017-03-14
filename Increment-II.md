@@ -129,6 +129,48 @@ Below images show other working examples.
 
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/Sampathscreenshots/Milestone.JPG)
 
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/Sampathscreenshots/Board.JPG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/Sampathscreenshots/Burnchart.JPG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/Sampathscreenshots/Completed%20issues.JPG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20II/Sampathscreenshots/story%20points%20and%20issues%20remaining.JPG)
+
+## Technology Used: 
+* HTML, CSS, Bootstrap, JS and Angular JS , MongoDB
+
+## Work Completed  
+
+* Design and Architecture of the Application 
+* Login, Registration and home page 
+* Login page register page validation 
+* User credentials stored in mongo DB
+* Weather API , Translator 
+* Hotel search implementation
+
+## GitHub Link: https://github.com/ASE-Team19/Project
+## Wiki Link: https://github.com/ASE-Team19/Project/wiki/Increment-II
+
+## Contribution: 
+* Sampath Gattu – 25% 
+* Prathyusha Pottabathula – 25% 
+* Sadanand Kallakuri – 25% 
+* Nalla Abhiram Reddy – 25%
+
+## Bibliography:
+
+* https://creately.com
+
+* https://w3layouts.com/
+
+* https://startbootstrap.com/
+
+* www.Yandex.com
+
+
+
+
 
 
 
