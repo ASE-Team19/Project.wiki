@@ -149,7 +149,7 @@ Below images show other working examples.
 * Weather API , Translator 
 * Hotel search implementation
 
-**GitHub Link:** https://github.com/ASE-Team19/Project
+**GitHub Link:** https://github.com/ASE-Team19/Project  
 **Wiki Link:** https://github.com/ASE-Team19/Project/wiki/Increment-II
 
 ## Contribution: 
