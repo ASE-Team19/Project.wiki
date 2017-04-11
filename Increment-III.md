@@ -62,7 +62,7 @@ In this phase of the project we have used the mentioned APIs to integrate the fe
 * Login Page:
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SampathScreenshot/Web-Login.JPG)
 
-![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/PrathyushaScreenshots/Android-Login.png)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/PrathyushaScreenshots/Android-Login1.png)
 
 * Registration Page:
 
@@ -82,7 +82,7 @@ We have used Yandex API to language translation. The API gives access to the Yan
 
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SampathScreenshot/Web-Lang-Convert.JPG)
 
-![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/PrathyushaScreenshots/Android-Lang-Convert.png)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/PrathyushaScreenshots/Android-Lang-Convert1.png)
 
 **Currency Converter:**  
 
@@ -90,7 +90,7 @@ We have used Yandex API to language translation. The API gives access to the Yan
 
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SampathScreenshot/Web-Currency-Convert.JPG)
 
-![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/PrathyushaScreenshots/Ionic-Currency-Converter.png)  
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/PrathyushaScreenshots/Ionic-Currency-Converter1.png)  
 
 
 
