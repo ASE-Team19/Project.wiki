@@ -68,7 +68,7 @@ In this phase of the project we have used the mentioned APIs to integrate the fe
 
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SampathScreenshot/Web-Register.JPG)
 
-![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/PrathyushaScreenshots/Android-Register.png)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/PrathyushaScreenshots/Android-Register1.png)
 
 * Home Page
 
