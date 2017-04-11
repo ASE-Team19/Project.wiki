@@ -92,6 +92,36 @@ We have used Yandex API to language translation. The API gives access to the Yan
 
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/PrathyushaScreenshots/Ionic-Currency-Converter1.png)  
 
+## Hotel search 
+Travel buddy provide users option of hotel search by implementing google places API . User has to provide the place details. It shows the hotels near by  
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/ionic_hotelsearch1.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/ionic_hotelsearch2.PNG)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/ionic_hotelsearch3.PNG)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/ionic_hotelsearch4.PNG)
+
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/web_hotel%20search1.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/web_hotel%20search2.PNG)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/web_hotel%20search3.PNG)
+
+twitter timelines : 
+we used twitter search API  to implement twitter timeline with hashtags . we can collect tweets filter using hashtags . 
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/JS%20twittertimeline.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/twittertimeline1.PNG)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/twittertimeline2.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/twittertimeline3.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/twittertimeline4.PNG)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/twittertimeline5.PNG)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/twittertimeline6.PNG)
+
+
+
+
 
 
 
