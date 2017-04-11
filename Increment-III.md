@@ -121,7 +121,7 @@ we used twitter search API  to implement twitter timeline with hashtags . we can
 
 **WEATHER REDIRECT:**<br><br>
 For this project, we have used **weatherunderground api** for retrieving the weather conditions for a place given by the user. Our weather page provides information about the climate conditions, temperature, wind speed, humidity, visibility, also a link is provided for some additional information.<br>
-The below image shows the weather page accessed by pressing on the weather image in the home page of the application.<br><>
+The below image shows the weather page accessed by pressing on the weather image in the home page of the application.<br>
 **Web View:**<br><br>
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/WeatherWeb.JPG)<br><br>
 **Android View:**<br><br>
