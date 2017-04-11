@@ -119,20 +119,20 @@ we used twitter search API  to implement twitter timeline with hashtags . we can
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/twittertimeline5.PNG)
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/twittertimeline6.PNG)
 
-**WEATHER REDIRECT**
-For this project, we have used **weatherunderground api** for retrieving the weather conditions for a place given by the user. Our weather page provides information about the climate conditions, temperature, wind speed, humidity, visibility, also a link is provided for some additional information.
-The below image shows the weather page accessed by pressing on the weather image in the home page of the application.
-**Web View:**
-![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/WeatherWeb.JPG)
-**Android View:**
-![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/WeatherPhone.JPG)
-Sample screens of the app.
-**Web View:**
-![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/KSWeb.JPG)
-![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/MiamiWeb.JPG)
-![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/NYweb.JPG)
+**WEATHER REDIRECT:**<br><br>
+For this project, we have used **weatherunderground api** for retrieving the weather conditions for a place given by the user. Our weather page provides information about the climate conditions, temperature, wind speed, humidity, visibility, also a link is provided for some additional information.<br>
+The below image shows the weather page accessed by pressing on the weather image in the home page of the application.<br><>
+**Web View:**<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/WeatherWeb.JPG)<br><br>
+**Android View:**<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/WeatherPhone.JPG)<br><br>
+Sample screens of the app.<br><br>
+**Web View:**<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/KSWeb.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/MiamiWeb.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/NYweb.JPG)<br><br>
 
-**Android View:**
+**Android View:**<br><br>
 <div align="center">
 <img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/AkronPhone.JPG" alt="Android" height=500px >
 <img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/AustinPhone.JPG" alt="Android" height=500px hspace="30"  /></div><br><br>
