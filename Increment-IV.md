@@ -54,7 +54,14 @@ twitter :
 
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/abhiram%20screenshots/twitterhomepage.PNG)
 
+This is the home page for twitter time line. we can choose our interest and the page is redirected to top places of interest in USA for the desired result. We have many choices like skiing, trekking, rafting, wildlife, theme parks etc. 
+If we choose any of the above the page is redirected to page with top results of places of interest for selected category. 
+
+
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/abhiram%20screenshots/twitterhomepage.PNG)
+
+This is the page with top 5 results related to that choice. If we choose any place it displays the recent tweets related to that place. 
+
 
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/abhiram%20screenshots/walldisney.PNG)
 ## VI.Project Management
