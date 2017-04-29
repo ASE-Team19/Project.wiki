@@ -64,6 +64,58 @@ This is the page with top 5 results related to that choice. If we choose any pla
 
 
 ![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/abhiram%20screenshots/walldisney.PNG)
+
+**WEATHER REDIRECT:**<br><br>
+For this project, we have used **weatherunderground api** for retrieving the weather conditions for a place given by the user. Our weather page provides information about the climate conditions, temperature, wind speed, humidity, visibility, also a link is provided for some additional information.<br>
+The below image shows the weather page accessed by pressing on the weather image in the home page of the application.<br>
+**Web View:**<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/WeatherWeb.JPG)<br><br>
+**Android View:**<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/WeatherPhone.JPG)<br><br>
+Sample screens of the app.<br><br>
+**Web View:**<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/KSWeb.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/MiamiWeb.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/NYweb.JPG)<br><br>
+
+**Android View:**<br><br>
+<div align="center">
+<img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/AkronPhone.JPG" alt="Android" height=500px >
+<img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/AustinPhone.JPG" alt="Android" height=500px hspace="30"  /></div><br><br>
+<div align="center">
+<img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/MiamiPhone.JPG" alt="Android" height=500px >
+<img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/KCPhone.JPG" alt="Android" height=500px hspace="30"  /></div><br><br>
+<div align="center">
+<img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/SadanandScreenshots/SFPhone.JPG" height="500" width="280" /></div><br><br>
+
+
+**EVENTS:**<br><br>
+The events page in this application, returns all the live events taking place according to the user’s input. The user is required to enter the details of city, category and keyword. We have used “Eventful API” for this purpose. This page returns information about the time, date, venue address along with the option for the users to give reviews to any event. Some of the sample screenshots of this page are shown below.<br><br>
+**Web View:**<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/events1.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/eventskc.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/eventsdallas1.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/eventsdallas2.JPG)<br><br>
+**Android View:**<br><br>
+<div align="center">
+<img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/eventsdallasphone.JPG" alt="Android" height=500px >
+<img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/eventskcphone.JPG" alt="Android" height=500px hspace="30"  /></div><br><br>
+
+**ATTRACTIONS:**<br><br>
+The attractions page of this application returns information about location of musuems, theatres along with many other interesting locations. Also it displays the weather information and address of each location. Some of the sample screenshots of this page are shown below.<br><br>
+**Web View:**<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/attractdallas.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/attractkc1.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/attractkc2.JPG)<br><br>
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/attractohio.JPG)<br><br>
+**Android View:**<br><br>
+<div align="center">
+<img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/attractdallasphone.JPG" alt="Android" height=500px >
+<img src="https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/sadanand%20screenshots/attractohiophone.JPG" alt="Android" height=500px hspace="30"  /></div><br><br>
+
+
+
+
 ## VI.Project Management
 
 
