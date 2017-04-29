@@ -36,8 +36,27 @@ Below are the test cases and their outputs.
 
 ## V. Deployment
 
+## Hotel search 
+Travel buddy provide users option of hotel search by implementing google places API . User has to provide the place details. It shows the hotels near by  
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/ionic_hotelsearch1.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/ionic_hotelsearch2.PNG)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/ionic_hotelsearch3.PNG)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/ionic_hotelsearch4.PNG)
 
 
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/web_hotel%20search1.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/web_hotel%20search2.PNG)
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/Increment%20III/AbhiramScreenshots/web_hotel%20search3.PNG)
+
+twitter : 
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/abhiram%20screenshots/twitterhomepage.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/abhiram%20screenshots/twitterhomepage.PNG)
+
+![](https://github.com/ASE-Team19/Project/blob/master/Documentation/increment%20IV/abhiram%20screenshots/walldisney.PNG)
 ## VI.Project Management
 
 
